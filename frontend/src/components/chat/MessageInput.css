@@ -1,0 +1,146 @@
+.message-input {
+  padding: 1rem;
+  background-color: #ffffff;
+  border-top: 1px solid #e5e7eb;
+}
+
+.message-input-container {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  width: 100%;
+}
+
+.message-input-buttons {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.message-input textarea {
+  flex: 1;
+  min-width: 0; /* Allows textarea to shrink below its content size */
+  padding: 0.75rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.375rem;
+  resize: none;
+  font-size: 1rem;
+  line-height: 1.5;
+  min-height: 2.5rem;
+  max-height: 10rem;
+  width: 100%;
+}
+
+.message-input textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+.message-input textarea:disabled {
+  background-color: #f8f9fa;
+  cursor: not-allowed;
+}
+
+.message-input button {
+  padding: 0.5rem 0.75rem;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  height: 2.5rem;
+  width: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.message-input button:hover {
+  background-color: #2563eb;
+}
+
+.message-input button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.file-upload-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.file-upload-label:hover {
+  background-color: #e5e7eb;
+}
+
+.uploaded-file-preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  background-color: #f3f4f6;
+  border-radius: 0.5rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid #e5e7eb;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #333;
+}
+
+.file-icon {
+  font-size: 1.2rem;
+  color: #ff69b4;
+}
+
+.file-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.remove-file-button {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #999;
+  margin-left: 1rem;
+  padding: 0;
+  line-height: 1;
+}
+
+.remove-file-button:hover {
+  color: #555;
+}
+
+.send-icon {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-bottom: 10px solid white;
+  transform: rotate(90deg);
+  margin-left: -0.2rem;
+  margin-top: 0.1rem;
+} 
